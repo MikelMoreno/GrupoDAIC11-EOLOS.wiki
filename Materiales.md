@@ -1,6 +1,6 @@
 Los materiales hardware utilizados son:
 * [Raspberry Pi 3B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
-* [Grove - Gas Sensor(MQ2)](https://www.seeedstudio.com/Grove-Gas-Sensor-MQ2.html)´
+* [Grove - Gas Sensor(MQ2)](https://www.seeedstudio.com/Grove-Gas-Sensor-MQ2.html)
 * [Grove - HCHO Sensor](https://www.seeedstudio.com/Grove-HCHO-Sensor.html)
 * [Magnetic switch](https://www.seeedstudio.com/Grove-Magnetic-Switch.html)
 * [Grove - Variable Color LED](https://www.seeedstudio.com/Grove-Magnetic-Switch.html)
