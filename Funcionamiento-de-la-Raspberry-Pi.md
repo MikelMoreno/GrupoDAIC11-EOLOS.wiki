@@ -33,3 +33,6 @@ El siguiente paso será el de crear el servicio que hará que el script _lector.
 - `sudo systemctl enable sensor_reader-startup.service`
 
 Esto hará que el script /home/pi/proyecto/startup.sh se ejecute cada vez que se realice un arranque del sistema.
+
+### Nota
+El script lector.py, por defecto, utiliza la dirección IP del servidor en la nube existente (http://93.189.90.190/). En caso de querer utilizar otro servidor, es preciso modificar dicho script.
