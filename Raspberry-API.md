@@ -4,7 +4,7 @@ El código desarrollado en este apartado cumple con 2 objetivos de la funcionali
 1. Obtener la configuración actual de la raspberry.
 2. Modificar la configuración actual de la raspberry. Concretamente el tiempo entre mediciones o sincronización con la nube, limite de Gas y HCHO antes de lanzar una señal encender la luz).
 
-# Archivo.json
+# parametros.json
 
 Este archivo contiene los parámetros que la raspberry usará como referencia a la hora de realizar sus funciones. Los campos del mismo son:
 - **TES**: Tiempo de espera para que la raspberry mande los datos recogidos a la base de datos InfluxDB
