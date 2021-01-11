@@ -10,3 +10,8 @@ La Raspberry Pi cuenta con un servicio que se ejecuta al arrancar el dispositivo
 8. Además, cada vez que se sincronice con la nube, en caso de que no se haya conseguido notificar la URL del túnel HTTP, se volverá a intentar tras la sincronización con la nube, hasta que se consiga notificarla satisfactoriamente.
 
 Además de todo esto, de forma paralela, se lanzará un contenedor Docker con el servidor REST que permite consultar y modificar los parámetros de la Raspberry (el contenedor está configurado para que se reinicie siempre que no se esté ejecutando, de tal forma que su ejecución comenzará de forma totalmente autónoma).
+
+Prerrequisitos:
+- Tener _ngrok_ instalado
+- Tener Docker engine y docker-compose instalados
+- Tener Python 3 instalado
