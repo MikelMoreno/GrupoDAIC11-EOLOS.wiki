@@ -28,7 +28,7 @@ Cuando ya esté clonado, podremos proceder a realizar la instalación para la nu
 
 # Uso 
 Para hacer uso del proyecto es necesario:
-1. Acceder desde el navegador a la direccion ip `http://93.189.90.190` e introducir los datos de usuario.
+1. Acceder desde el navegador a la direccion ip `http://93.189.90.190` e introducir los datos de usuario (la Raspberry Pi del prototipo pertenece al usuario _a@a.com_, con contraseña _mypass_).
 
 2. Una vez dentro del sistema se puede elegir que dispositivo se desea seleccionar y acceder a los datos en tiempo real.
 
