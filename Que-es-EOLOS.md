@@ -1,4 +1,3 @@
-# ¿Que es EOLOS?
 Eolos es un proyecto de la asignatura [Desarrollo de Aplicaciones para Internet de las Cosas de la Universidad de Deusto](https://gaude.deusto.es/doa/consultaPublica/look%5bconpub%5dMostrarPubGuiaDocAs?entradaPublica=true&idiomaPais=es.ES&_anoAcademico=2020&_codAsignatura=145355).
 
 El objetivo es la creación de un sistema que  permite monitorizar la calidad y, por consecuencia, la ventilación de espacios cerrados, registrando, a su vez, diferentes características (estáticas y dinámicas) del entorno, de manera que pueda ofrecer datos que permitan realizar un análisis exhaustivo que pueda llevar a conclusiones clave en la lucha contra la covid-19.
