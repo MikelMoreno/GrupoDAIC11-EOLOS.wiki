@@ -5,6 +5,6 @@ La parte denominada como "cloud" (ya que reside e un servidor remoto) contiene u
 
 Dichos contenedores interactúan entre ellos de la siguiente forma:
 
-      (envía datos)      (genera dashboard)
-            |                   |
-[Influx] <-----> [Grafana] <---------> [MERN web app]
+``
+[Influx] --(envía datos)--> [Grafana] --(genera dashboard)--> [MERN web app]
+``
