@@ -6,6 +6,8 @@ Los materiales hardware utilizados son:
 * [Grove - Variable Color LED](https://www.seeedstudio.com/Grove-Magnetic-Switch.html)
 * [Grove Base Hat for Raspberry Pi](https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi/)
 
+Es importante tener en cuenta que no es recomendable conectar o desconectar los sensores analógicos mientras la Raspberry Pi esté encendida.
+
 La raspberry cuenta con [Raspberry Pi OS](https://www.raspberrypi.org/software/) como sistema operativo.
 
 Para el desarrollo de la web app se hace uso de MERN:
