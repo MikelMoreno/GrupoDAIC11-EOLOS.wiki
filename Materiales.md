@@ -10,7 +10,7 @@ Es importante tener en cuenta que no es recomendable conectar o desconectar los 
 
 La raspberry cuenta con [Raspberry Pi OS](https://www.raspberrypi.org/software/) como sistema operativo.
 
-Para el desarrollo de la web app se hace uso de MERN:
+Para el desarrollo de la web app se hace uso de MERN stack:
 - [MongoDB](https://www.mongodb.com/es)
 - [Express](https://expressjs.com/es/)
 - [React](https://es.reactjs.org/)
