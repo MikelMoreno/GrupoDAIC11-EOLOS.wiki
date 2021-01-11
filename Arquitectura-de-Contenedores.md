@@ -6,5 +6,7 @@ La parte denominada como "cloud" (ya que reside e un servidor remoto) contiene u
 Dichos contenedores interactúan entre ellos de la siguiente forma:
 
 ``
-[Influx] --(envía datos)--> [Grafana] --(genera dashboard)--> [MERN web app]
+[Influx] --(obtiene datos)--> [Grafana] --(genera dashboard)--> [MERN web app]
 ``
+
+Además, el servidor REST que hay en la Raspberry está alojado en un contenedor de Docker con una imagen de Node.js.
